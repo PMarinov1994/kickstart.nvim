@@ -3,7 +3,8 @@ return {
     python = {
       analysis = {
         -- typeCheckingMode = 'strict',
-        diagnosticMode = 'workspace', -- 'openFilesOnly'
+        -- diagnosticMode = 'workspace',
+        diagnosticMode = 'openFilesOnly',
       },
     },
   },

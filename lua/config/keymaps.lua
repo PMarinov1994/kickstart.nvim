@@ -148,4 +148,4 @@ vim.keymap.set('n', '<Down>', ':resize -2<CR>')
 
 vim.keymap.set('n', 'q', '<nop>', {})
 
-vim.opt.colorcolumn = '105'
+vim.opt.colorcolumn = '120'
